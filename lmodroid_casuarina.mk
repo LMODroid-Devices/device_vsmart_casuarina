@@ -12,12 +12,12 @@ $(call inherit-product, $(SRC_TARGET_DIR)/product/non_ab_device.mk)
 PRODUCT_SHIPPING_API_LEVEL := 28
 
 # Inherit some common Lineage stuff.
-$(call inherit-product, vendor/lineage/config/common_full_phone.mk)
+$(call inherit-product, vendor/lmodroid/config/common_full_phone.mk)
 
 # Inherit from device makefile
 $(call inherit-product, $(LOCAL_PATH)/device.mk)
 
-PRODUCT_NAME := lineage_casuarina
+PRODUCT_NAME := lmodroid_casuarina
 PRODUCT_DEVICE := casuarina
 PRODUCT_MANUFACTURER := vsmart
 PRODUCT_BRAND := vsmart
